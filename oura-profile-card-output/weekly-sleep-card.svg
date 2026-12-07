@@ -7,7 +7,7 @@
     Sleep Score
   </text>
   <text x="20" y="70" font-size="18" fill="#cccccc" font-family="Arial, sans-serif">
-    2026-11-30 → 2026-12-06
+    2026-12-01 → 2026-12-07
   </text>
 
   <!-- Chart Area -->
@@ -19,23 +19,23 @@
   <!-- Dotted Threshold Lines & Labels -->
   <g id="extra-lines">
     
-        <line x1="80" y1="189.6153846153846" x2="620" y2="189.6153846153846"
+        <line x1="80" y1="172.22222222222223" x2="620" y2="172.22222222222223"
               stroke="#bbbbbb" stroke-width="1" stroke-dasharray="3,3" />
-        <text x="630" y="193.6153846153846" text-anchor="start"
+        <text x="630" y="176.22222222222223" text-anchor="start"
               font-size="12" fill="#bbbbbb" font-family="Arial, sans-serif">
           60 (Fair)
         </text>
       
-        <line x1="80" y1="162.69230769230768" x2="620" y2="162.69230769230768"
+        <line x1="80" y1="150" x2="620" y2="150"
               stroke="#bbbbbb" stroke-width="1" stroke-dasharray="3,3" />
-        <text x="630" y="166.69230769230768" text-anchor="start"
+        <text x="630" y="154" text-anchor="start"
               font-size="12" fill="#bbbbbb" font-family="Arial, sans-serif">
           70 (Good)
         </text>
       
-        <line x1="80" y1="122.3076923076923" x2="620" y2="122.3076923076923"
+        <line x1="80" y1="116.66666666666667" x2="620" y2="116.66666666666667"
               stroke="#bbbbbb" stroke-width="1" stroke-dasharray="3,3" />
-        <text x="630" y="126.3076923076923" text-anchor="start"
+        <text x="630" y="120.66666666666667" text-anchor="start"
               font-size="12" fill="#bbbbbb" font-family="Arial, sans-serif">
           85 (Optimal)
         </text>
@@ -43,17 +43,17 @@
   </g>
 
   <!-- Main Line Chart Path -->
-  <path d="M 80,146.53846153846155 L 170,157.30769230769232 L 260,114.23076923076924 L 350,208.46153846153845 L 440,103.46153846153847 L 530,216.53846153846155 L 620,141.15384615384616" fill="none" stroke="#6B8EFF" stroke-width="2"/>
+  <path d="M 80,145.55555555555554 L 170,110 L 260,187.77777777777777 L 350,101.11111111111111 L 440,194.44444444444446 L 530,132.22222222222223 L 620,218.88888888888889" fill="none" stroke="#6B8EFF" stroke-width="2"/>
 
   <!-- Data Points -->
   <g fill="#ffffff">
-    <circle cx="80" cy="146.53846153846155" r="4" fill="#ffffff" />
-<circle cx="170" cy="157.30769230769232" r="4" fill="#ffffff" />
-<circle cx="260" cy="114.23076923076924" r="4" fill="#ffffff" />
-<circle cx="350" cy="208.46153846153845" r="4" fill="#ffffff" />
-<circle cx="440" cy="103.46153846153847" r="4" fill="#ffffff" />
-<circle cx="530" cy="216.53846153846155" r="4" fill="#ffffff" />
-<circle cx="620" cy="141.15384615384616" r="4" fill="#ffffff" />
+    <circle cx="80" cy="145.55555555555554" r="4" fill="#ffffff" />
+<circle cx="170" cy="110" r="4" fill="#ffffff" />
+<circle cx="260" cy="187.77777777777777" r="4" fill="#ffffff" />
+<circle cx="350" cy="101.11111111111111" r="4" fill="#ffffff" />
+<circle cx="440" cy="194.44444444444446" r="4" fill="#ffffff" />
+<circle cx="530" cy="132.22222222222223" r="4" fill="#ffffff" />
+<circle cx="620" cy="218.88888888888889" r="4" fill="#ffffff" />
 
   </g>
 
@@ -62,37 +62,37 @@
     
       <text x="80" y="245" text-anchor="middle"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        11-30
+        12-01
       </text>
     
       <text x="170" y="245" text-anchor="middle"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        12-01
+        12-02
       </text>
     
       <text x="260" y="245" text-anchor="middle"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        12-02
+        12-03
       </text>
     
       <text x="350" y="245" text-anchor="middle"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        12-03
+        12-04
       </text>
     
       <text x="440" y="245" text-anchor="middle"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        12-04
+        12-05
       </text>
     
       <text x="530" y="245" text-anchor="middle"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        12-05
+        12-06
       </text>
     
       <text x="620" y="245" text-anchor="middle"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        12-06
+        12-07
       </text>
     
   </g>
@@ -102,27 +102,27 @@
     
       <text x="70" y="234" text-anchor="end"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        45
+        34
       </text>
     
       <text x="70" y="206" text-anchor="end"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        55
+        47
       </text>
     
       <text x="70" y="178" text-anchor="end"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        66
+        59
       </text>
     
       <text x="70" y="150" text-anchor="end"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        76
+        72
       </text>
     
       <text x="70" y="122" text-anchor="end"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        87
+        84
       </text>
     
       <text x="70" y="94" text-anchor="end"
