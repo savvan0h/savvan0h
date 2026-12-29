@@ -19,23 +19,23 @@
   <!-- Dotted Threshold Lines & Labels -->
   <g id="extra-lines">
     
-        <line x1="80" y1="176.8" x2="620" y2="176.8"
+        <line x1="80" y1="207.2972972972973" x2="620" y2="207.2972972972973"
               stroke="#bbbbbb" stroke-width="1" stroke-dasharray="3,3" />
-        <text x="630" y="180.8" text-anchor="start"
+        <text x="630" y="211.2972972972973" text-anchor="start"
               font-size="12" fill="#bbbbbb" font-family="Arial, sans-serif">
           60 (Fair)
         </text>
       
-        <line x1="80" y1="148.8" x2="620" y2="148.8"
+        <line x1="80" y1="169.45945945945945" x2="620" y2="169.45945945945945"
               stroke="#bbbbbb" stroke-width="1" stroke-dasharray="3,3" />
-        <text x="630" y="152.8" text-anchor="start"
+        <text x="630" y="173.45945945945945" text-anchor="start"
               font-size="12" fill="#bbbbbb" font-family="Arial, sans-serif">
           70 (Good)
         </text>
       
-        <line x1="80" y1="106.8" x2="620" y2="106.8"
+        <line x1="80" y1="112.70270270270271" x2="620" y2="112.70270270270271"
               stroke="#bbbbbb" stroke-width="1" stroke-dasharray="3,3" />
-        <text x="630" y="110.8" text-anchor="start"
+        <text x="630" y="116.70270270270271" text-anchor="start"
               font-size="12" fill="#bbbbbb" font-family="Arial, sans-serif">
           85 (Optimal)
         </text>
@@ -43,16 +43,16 @@
   </g>
 
   <!-- Main Line Chart Path -->
-  <path d="M 80,106.8 L 170,140.39999999999998 L 260,104 L 350,179.6 L 440,126.4 L 530,157.2 L 620,216" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M 80,112.70270270270271 L 170,158.10810810810813 L 260,108.9189189189189 L 350,211.0810810810811 L 440,139.18918918918916 L 530,180.8108108108108 L 620,154.32432432432432" fill="none" stroke="#ffffff" stroke-width="2"/>
 
   <!-- Data Points -->
-  <circle cx="80" cy="106.8" r="4" fill="#ffffff" />
-<circle cx="170" cy="140.39999999999998" r="4" fill="#ffffff" />
-<circle cx="260" cy="104" r="4" fill="#ffffff" />
-<circle cx="350" cy="179.6" r="4" fill="#ffffff" />
-<circle cx="440" cy="126.4" r="4" fill="#ffffff" />
-<circle cx="530" cy="157.2" r="4" fill="#ffffff" />
-<circle cx="620" cy="216" r="4" fill="#ffffff" />
+  <circle cx="80" cy="112.70270270270271" r="4" fill="#ffffff" />
+<circle cx="170" cy="158.10810810810813" r="4" fill="#ffffff" />
+<circle cx="260" cy="108.9189189189189" r="4" fill="#ffffff" />
+<circle cx="350" cy="211.0810810810811" r="4" fill="#ffffff" />
+<circle cx="440" cy="139.18918918918916" r="4" fill="#ffffff" />
+<circle cx="530" cy="180.8108108108108" r="4" fill="#ffffff" />
+<circle cx="620" cy="154.32432432432432" r="4" fill="#ffffff" />
 
 
   <!-- X-axis Tick Labels -->
@@ -100,27 +100,27 @@
     
       <text x="70" y="234" text-anchor="end"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        41
+        54
       </text>
     
       <text x="70" y="206" text-anchor="end"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        51
+        61
       </text>
     
       <text x="70" y="178" text-anchor="end"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        61
+        69
       </text>
     
       <text x="70" y="150" text-anchor="end"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        71
+        76
       </text>
     
       <text x="70" y="122" text-anchor="end"
             font-size="12" fill="#ffffff" font-family="Arial, sans-serif">
-        81
+        84
       </text>
     
       <text x="70" y="94" text-anchor="end"
